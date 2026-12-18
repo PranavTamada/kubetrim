@@ -1,0 +1,10 @@
+# MongoDB 7 for local development (KubeTrim uses $percentile, which needs 7.0+).
+services:
+  mongo:
+    image: mongo:7.0
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo-data:/data/db
+volumes:
+  mongo-data:
