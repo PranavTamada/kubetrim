@@ -68,7 +68,7 @@ describe('auth', () => {
 
   test('duplicate email -> 409, wrong password -> 401 with a generic message', async () => {
     const { email } = await registerUser();
-    const dup = await request(app).post('/api/auth/register').send({ name: 'X', email, password: 'password123' });
+    const dup = await request(app).post('/api/auth/register').send({ name: 'Tester', email, password: 'password123' });
     expect(dup.status).toBe(409);
 
     const bad = await request(app).post('/api/auth/login').send({ email, password: 'wrong-password' });
