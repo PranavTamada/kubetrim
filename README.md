@@ -4,7 +4,7 @@
 
 Built with **MongoDB · Express · React · Node.js**.
 
-![CI](https://github.com/<your-username>/kubetrim/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/PranavTamada/kubetrim/actions/workflows/ci.yml/badge.svg)
 
 ![Demo](docs/demo.gif)
 
